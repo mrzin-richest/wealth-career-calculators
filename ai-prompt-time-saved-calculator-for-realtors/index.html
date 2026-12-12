@@ -22,4 +22,4 @@
 <p><small>Educational tool only, not financial, tax, or trading advice. Prices shown were verified on 2026-12-12 and may change on Gumroad.</small></p>
 </main><script>function money(n){return "$"+Number(n).toLocaleString("en-US",{maximumFractionDigits:2})}
 function calc(){const tasks=parseFloat(document.getElementById('tasks').value)||0,minutes=parseFloat(document.getElementById('minutes').value)||0,hourly=parseFloat(document.getElementById('hourly').value)||0,weeks=parseFloat(document.getElementById('weeks').value)||0;const out=(()=>{const hours=tasks*minutes*weeks/60;return [["Hours saved per year",hours.toFixed(1)],["Value of time saved",money(hours*hourly)],["Cheatsheet payback (days)",(hours*hourly>0?(9/(hours*hourly/365)).toFixed(1):"—")]]})();document.getElementById("result").innerHTML=out.map(x=>"<p><strong>"+x[0]+":</strong> "+x[1]+"</p>").join("")}
-calc();</script></body></html>
+calc();</script><!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a8c13426219f44419a944cd4334f73ec"}'></script><!-- End Cloudflare Web Analytics --></body></html>

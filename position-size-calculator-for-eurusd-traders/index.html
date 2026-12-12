@@ -22,4 +22,4 @@
 <p><small>Educational tool only, not financial, tax, or trading advice. Prices shown were verified on 2026-12-12 and may change on Gumroad.</small></p>
 </main><script>function money(n){return "$"+Number(n).toLocaleString("en-US",{maximumFractionDigits:2})}
 function calc(){const balance=parseFloat(document.getElementById('balance').value)||0,risk=parseFloat(document.getElementById('risk').value)||0,stop=parseFloat(document.getElementById('stop').value)||0,value=parseFloat(document.getElementById('value').value)||0;const out=(()=>{const riskD=balance*risk/100,lots=stop>0&&value>0?riskD/(stop*value):0;return [["Dollar risk",money(riskD)],["Position size (lots)",lots.toFixed(3)],["Loss if stop hits",money(lots*stop*value)]]})();document.getElementById("result").innerHTML=out.map(x=>"<p><strong>"+x[0]+":</strong> "+x[1]+"</p>").join("")}
-calc();</script></body></html>
+calc();</script><!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a8c13426219f44419a944cd4334f73ec"}'></script><!-- End Cloudflare Web Analytics --></body></html>
